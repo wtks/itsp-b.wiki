@@ -7,5 +7,5 @@ Welcome to the itsp-b wiki!
 - [機能性](https://github.com/wtks/itsp-b/wiki/%E6%A9%9F%E8%83%BD%E6%80%A7)
 - [パッケージデザイン](https://github.com/wtks/itsp-b/wiki/%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3)
 - [エレベーターピッチ](https://github.com/wtks/itsp-b/wiki/%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%94%E3%83%83%E3%83%81)
-- [Doneの定義定義](https://github.com/wtks/itsp-b/wiki/Done%E3%81%AE%E5%AE%9A%E7%BE%A9)
+- [Doneの定義](https://github.com/wtks/itsp-b/wiki/Done%E3%81%AE%E5%AE%9A%E7%BE%A9)
 
