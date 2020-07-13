@@ -1,6 +1,6 @@
 ## [Semantic Scholar API](http://s2-public-api-prod.us-west-2.elasticbeanstalk.com)
 
-## [dblp](https://dblp.uni-trier.de/faq/13501473)
+## [dblp search API](https://dblp.uni-trier.de/faq/13501473)
 キーワード検索できる
 
 使用例
