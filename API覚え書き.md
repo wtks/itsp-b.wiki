@@ -7,6 +7,6 @@
 https://dblp.org/search/publ/api?format=json&c=0&h=5&q=covid
 
 ```javascript
-title = response.hit[n].info.title
-doi = response.hit[n].info.doi // can be undefined
+title = response.hits.hit[n].info.title
+doi = response.hits.hit[n].info.doi // can be undefined
 ```
